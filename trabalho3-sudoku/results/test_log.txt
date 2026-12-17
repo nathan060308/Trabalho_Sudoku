@@ -1,0 +1,20 @@
+test_kb (test_bonus_9x9.BonusTests.test_kb) ... ok
+test_lbm (test_bonus_9x9.BonusTests.test_lbm) ... ok
+test_ltn (test_bonus_9x9.BonusTests.test_ltn) ... ok
+test_dimacs (test_sudoku.SudokuTests.test_dimacs) ... ok
+test_experiment (test_sudoku.SudokuTests.test_experiment) ... ok
+test_gradient (test_sudoku.SudokuTests.test_gradient) ... ok
+test_independent_oracle (test_sudoku.SudokuTests.test_independent_oracle) ... ok
+test_kb_counts (test_sudoku.SudokuTests.test_kb_counts) ... ok
+test_lbm_empty (test_sudoku.SudokuTests.test_lbm_empty) ... ok
+test_lbm_energy_and_sampler (test_sudoku.SudokuTests.test_lbm_energy_and_sampler) ... ok
+test_ltn_clues (test_sudoku.SudokuTests.test_ltn_clues) ... ok
+test_ltn_hybrid_repair (test_sudoku.SudokuTests.test_ltn_hybrid_repair) ... ok
+test_ltn_library_and_rules (test_sudoku.SudokuTests.test_ltn_library_and_rules) ... ok
+test_ltn_partial_demo (test_sudoku.SudokuTests.test_ltn_partial_demo) ... ok
+test_repair_all_heuristics (test_sudoku.SudokuTests.test_repair_all_heuristics) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 5.977s
+
+OK

@@ -1,0 +1,7 @@
+method,difficulty,n,solved,rate,relaxed_rate,mean_time,mean_iters,mean_viol,mean_repairs
+lbm,easy,30,30,1.0,1.0,0.0094,333.8667,0.0,0.0
+lbm,hard,30,30,1.0,1.0,0.0216,1267.5333,0.0,0.0
+lbm,medium,30,30,1.0,1.0,0.0136,759.3,0.0,0.0
+ltn,easy,30,27,0.9,0.9,0.1482,72.3667,0.4667,0.0
+ltn,hard,30,15,0.5,0.5,0.4355,271.6333,2.7333,0.0
+ltn,medium,30,30,1.0,1.0,0.0908,54.8333,0.0,0.0

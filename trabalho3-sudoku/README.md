@@ -3,7 +3,7 @@
 Fundamentos de IA — ICOMP/UFAM | Prof. Edjard Mota | 2026
 
 **Equipe:** Heitor Oliveira Rocha; Lorenzo Augusto da Costa Freitas; John Kennedy de Almeida Castro; Victor Silva Veras de Souza; Nathan Vinicius de Andrade Maciel  
-**Repositório:** [preencher URL do repositório da equipe]
+**Repositório:** https://github.com/nathan060308/Trabalho_Sudoku
 
 Implementação do template original: KB proposicional R1–R5, LTN fuzzy por Adam, LBM por simulated annealing e três heurísticas de reparo. O LTN usa diretamente PyTorch e LTNtorch 1.0.2: grounding de predicado, operações fuzzy, quantificação, SatAgg e gradiente automático por Adam. O bônus 9×9 também usa LTNtorch. Não existe `_grader.py` no ZIP recebido; há testes próprios independentes.
 

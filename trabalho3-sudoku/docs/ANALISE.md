@@ -1,7 +1,7 @@
 # Análise crítica — Trabalho 3: Sudoku 4×4 em NeSy AI
 
 **Equipe (3–6 integrantes):** Heitor Oliveira Rocha; Lorenzo Augusto da Costa Freitas; John Kennedy de Almeida Castro; Victor Silva Veras de Souza; Nathan Vinicius de Andrade Maciel  
-**Repositório:** [preencher URL do repositório da equipe]
+**Repositório:** https://github.com/nathan060308/Trabalho_Sudoku
 **Disciplina:** Fundamentos de IA — ICOMP/UFAM  
 **Professor:** Edjard Mota
 
